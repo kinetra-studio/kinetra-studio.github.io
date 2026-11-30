@@ -29,6 +29,8 @@
         <li>Ad, e-posta ya da telefon numarası istemeyiz. Hesabın Game Center kimliğine ya da anonim bir hesaba bağlıdır.</li>
         <li>Sunucuda yalnızca takım adın, ligin, kupaların, tecrübe taşların ve maç sayıların saklanır.</li>
         <li>Uygulama ücretsizdir ve Google AdMob reklamları gösterir. Reklam takibi yalnızca iOS'ta izin verirsen yapılır.</li>
+        <li>Oyunu geliştirmek için hangi ekranların ve özelliklerin kullanıldığını ölçeriz; reklam için kullanılmaz ve <em>Ayarlar</em>'dan kapatılabilir.</li>
+        <li>Destek ekibine yazdığın mesajlar ve cevaplarımız hesabına bağlı olarak saklanır.</li>
         <li>Verilerini satmayız.</li>
       </ul>
     </section>
@@ -44,7 +46,11 @@
     <h3>Arkadaşınla oyna</h3>
     <p>Bir oda kurduğunda oyun rastgele bir oda kodu üretir; kod yalnızca senin paylaştığın kişilere gider, eşleşme Apple Game Center üzerinden olur. Bir arkadaşını takım adıyla davet ettiğinde iki hesabın kimliği, senin takım adın ve oda kodu kısa süreliğine bir davet kaydında saklanır; bu kaydı yalnızca ikiniz görebilirsiniz. Kayıt maç başlayınca, davet reddedilince ya da iptal edilince silinir.</p>
     <h3>Çevrim içi maçlar</h3>
-    <p>Başka bir oyuncuyla eşleştiğinde eşleştirme ve maç Apple Game Center üzerinden yürür. Rakibine takım adın, Game Center görünen adın, forman, dizilimin, maç sırasındaki hareketlerin ve gönderdiğin emojiler iletilir. Maç içeriği bizim sunucularımızda saklanmaz.</p>
+    <p>Başka bir oyuncuyla eşleştiğinde eşleştirme ve maç Apple Game Center üzerinden yürür. Rakibine takım adın, Game Center görünen adın, forman, dizilimin, maç sırasındaki hareketlerin, gönderdiğin emojiler ve maç sonunda seçtiğin hazır mesajlar iletilir. Maç içeriği ve mesajlar bizim sunucularımızda saklanmaz.</p>
+    <h3>Kullanım istatistikleri (Google Analytics for Firebase)</h3>
+    <p>Oyunu geliştirmek için hangi ekranların açıldığını, hangi düğmelere basıldığını ve maçların nasıl geçtiğini (mod, skor, süre, kullanılan güçler, sonuç) ölçeriz. Bunun için Google Analytics for Firebase hesap kimliğini, uygulamanın bu kurulumuna ait kimliği, cihaz modeli ve sistem sürümünü, dil ve ülke bilgisini ve IP adresinden çıkarılan yaklaşık konumu işler. Takım adın, yazdığın metinler ve reklam tanımlayıcısı bu ölçüme <strong>hiç</strong> girmez; veriler reklam için kullanılmaz. Ölçümü <em>Ayarlar → Kullanım istatistikleri</em>'nden kapatabilirsin.</p>
+    <h3>Destek talepleri</h3>
+    <p><em>Ayarlar → Destek</em>'ten bize yazdığında mesajın, seçtiğin konu, hesap kimliğin, takım adın, ligin, uygulama ve iOS sürümün, cihaz modelin ve uygulama dilin saklanır; sorunu yanıtlayabilmemiz için. Mesajını ve cevaplarımızı yalnızca sen ve destek ekibimiz görebilir.</p>
     <h3>Reklamlar (Google AdMob)</h3>
     <p>Maç aralarında geçiş reklamları gösteririz. Günlük ücretsiz maçların bittiğinde bir maç daha için ödüllü reklam izlemeyi seçebilirsin. Reklamları Google AdMob gösterir. Bunun için Google cihaz ve uygulama bilgilerini, IP adresinden çıkarılan yaklaşık konumu ve reklamla etkileşimini (gösterim, tıklama, izlenme) işler. Cihazının reklam tanımlayıcısını (IDFA) <strong>yalnızca iOS'taki izin penceresinde “İzin Ver” dersen</strong> işler. İzin vermezsen reklam yine gösterilir ama kişiselleştirilmez. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de reklamdan önce Google'ın onay formu çıkar. Seçimini <em>Ayarlar → Reklam gizlilik seçenekleri</em>'nden, takip iznini iOS'ta <em>Ayarlar → Gizlilik ve Güvenlik → Takip</em>'ten değiştirebilirsin.</p>
     <h3>Uygulama doğrulama</h3>
@@ -58,6 +64,8 @@
       <thead><tr><th>Amaç</th><th>Veriler</th><th>Hukuki sebep</th></tr></thead>
       <tbody>
         <tr><td>Oyunu sunmak, ilerlemeni saklamak, çevrim içi maç</td><td>Hesap ve oyun profili, takım adı, maç verisi</td><td>Sözleşmenin ifası (KVKK m.5/2-c, GDPR m.6/1-b)</td></tr>
+        <tr><td>Destek taleplerini yanıtlamak</td><td>Destek mesajları, hesap kimliği, takım adı, uygulama ve cihaz bilgisi</td><td>Sözleşmenin ifası (KVKK m.5/2-c, GDPR m.6/1-b)</td></tr>
+        <tr><td>Oyunu geliştirmek (kullanım istatistikleri)</td><td>Ekran ve düğme kullanımı, maç özetleri, hesap ve kurulum kimliği, cihaz bilgisi, yaklaşık konum</td><td>Meşru menfaat (KVKK m.5/2-f, GDPR m.6/1-f); <em>Ayarlar</em>'dan kapatılabilir</td></tr>
         <tr><td>Kötüye kullanımı önlemek</td><td>Uygulama doğrulama sonucu</td><td>Meşru menfaat (KVKK m.5/2-f, GDPR m.6/1-f)</td></tr>
         <tr><td>Reklam göstermek ve ölçmek</td><td>Cihaz bilgileri, yaklaşık konum, reklam etkileşimi; izin verirsen reklam tanımlayıcısı</td><td>Kişiselleştirilmiş reklam ve takip için açık rıza (KVKK m.5/1, GDPR m.6/1-a); diğerleri için meşru menfaat</td></tr>
       </tbody>
@@ -67,7 +75,8 @@
     <div class="table-scroll"><table>
       <thead><tr><th>Sağlayıcı</th><th>Ne için</th></tr></thead>
       <tbody>
-        <tr><td>Google — Firebase Authentication, Cloud Firestore, App Check</td><td>Hesap, oyun profili, takım adları, uygulama doğrulama</td></tr>
+        <tr><td>Google — Firebase Authentication, Cloud Firestore, App Check</td><td>Hesap, oyun profili, takım adları, destek talepleri, uygulama doğrulama</td></tr>
+        <tr><td>Google — Google Analytics for Firebase</td><td>Kullanım istatistikleri</td></tr>
         <tr><td>Google — AdMob ve User Messaging Platform</td><td>Reklamlar ve reklam onayı</td></tr>
         <tr><td>Apple — Game Center, App Attest, DeviceCheck</td><td>Kimlik, eşleştirme, çevrim içi maç, cihaz doğrulama</td></tr>
       </tbody>
@@ -75,7 +84,7 @@
     <p>Bu sağlayıcılar verileri Türkiye ve Avrupa Ekonomik Alanı dışında, özellikle ABD'de işleyebilir. Bu aktarımlar KVKK m.9 ve GDPR'ın 5. bölümü kapsamında, sağlayıcıların standart sözleşme hükümleri ve benzeri güvenceleri çerçevesinde yapılır.</p>
 
     <h2>6. Saklama süreleri</h2>
-    <p>Oyun profilin ve takım adın hesabın var olduğu sürece saklanır. Reklam verileri Google'ın AdMob için belirlediği sürelerle Google tarafından saklanır.</p>
+    <p>Oyun profilin, takım adın ve destek taleplerin hesabın var olduğu sürece saklanır. Kullanım istatistikleri en fazla 14 ay saklanır. Reklam verileri Google'ın AdMob için belirlediği sürelerle Google tarafından saklanır.</p>
 
     <h2>7. Hakların</h2>
     <p>KVKK m.11 ve GDPR kapsamında verilerine erişme, düzeltilmesini, silinmesini ya da işlemenin kısıtlanmasını isteme, itiraz etme ve verilerini taşıma hakların vardır. Hesabının ve oyun verilerinin silinmesi dahil her talep için <a href="mailto:walletmonapp@yandex.com">walletmonapp@yandex.com</a> adresine yaz. En geç 30 gün içinde yanıtlarız. Bu adres Yandex'te (Rusya Federasyonu) barındırılır. Yazdığın e-posta orada saklanır; bu, yalnızca talebine yanıt verebilmek için yapılan arızi bir aktarımdır (KVKK m.9/6-b, GDPR m.49/1-b). Yanıtımızdan memnun kalmazsan Kişisel Verileri Koruma Kurulu'na ya da bulunduğun AB ülkesinin veri koruma otoritesine başvurabilirsin.</p>
@@ -102,6 +111,8 @@
         <li>We never ask for your name, email or phone number. Your account is tied to your Game Center identity or to an anonymous account.</li>
         <li>Only your team name, league, trophies, experience gems and match counts are stored on our servers.</li>
         <li>The App is free and shows Google AdMob ads. Ad tracking happens only if you allow it in iOS.</li>
+        <li>We measure which screens and features are used to improve the game; this is never used for ads and can be switched off in <em>Settings</em>.</li>
+        <li>Messages you send to support, and our answers, are stored with your account.</li>
         <li>We never sell your data.</li>
       </ul>
     </section>
@@ -117,7 +128,11 @@
     <h3>Playing with a friend</h3>
     <p>When you make a room, the game creates a random room code; it only goes to the people you share it with, and the match is set up through Apple Game Center. When you invite a friend by team name, both account IDs, your team name and the room code are kept briefly in an invite record that only the two of you can see. It is deleted when the match starts, the invite is declined or it is cancelled.</p>
     <h3>Online matches</h3>
-    <p>When you are matched with another player, matchmaking and the match run through Apple Game Center. Your team name, Game Center display name, kit, formation, in-match moves and the emotes you send are shared with your opponent. Match content is not stored on our servers.</p>
+    <p>When you are matched with another player, matchmaking and the match run through Apple Game Center. Your team name, Game Center display name, kit, formation, in-match moves, the emotes you send and the ready-made messages you pick after the match are shared with your opponent. Match content and messages are not stored on our servers.</p>
+    <h3>Usage statistics (Google Analytics for Firebase)</h3>
+    <p>To improve the game we measure which screens are opened, which buttons are tapped and how matches go (mode, score, length, powers used, result). For this, Google Analytics for Firebase processes your account ID, an ID for this installation of the App, your device model and system version, language and country, and approximate location derived from your IP address. Your team name, anything you type and the advertising identifier are <strong>never</strong> part of it, and the data is not used for ads. You can switch it off in <em>Settings → Usage statistics</em>.</p>
+    <h3>Support requests</h3>
+    <p>When you write to us from <em>Settings → Support</em>, we store your message, the topic you chose, your account ID, team name, league, App and iOS version, device model and App language, so that we can answer. Only you and our support team can see your messages and our answers.</p>
     <h3>Ads (Google AdMob)</h3>
     <p>We show interstitial ads between matches. When your free matches for the day are used up, you can choose to watch a rewarded ad for one more. The ads are served by Google AdMob, which processes device and app information, approximate location derived from your IP address, and your interaction with ads (impressions, clicks, views). It processes your device's advertising identifier (IDFA) <strong>only if you tap “Allow” in the iOS prompt</strong>. If you don't, ads are still shown but not personalised. In the EEA, the UK and Switzerland, Google's consent form is shown before ads. You can change your choice in <em>Settings → Ad privacy options</em>, and tracking permission in iOS under <em>Settings → Privacy &amp; Security → Tracking</em>.</p>
     <h3>App verification</h3>
@@ -131,6 +146,8 @@
       <thead><tr><th>Purpose</th><th>Data</th><th>Legal basis</th></tr></thead>
       <tbody>
         <tr><td>Providing the game, keeping your progress, online matches</td><td>Account and game profile, team name, match data</td><td>Performance of a contract (GDPR Art. 6(1)(b))</td></tr>
+        <tr><td>Answering support requests</td><td>Support messages, account ID, team name, App and device information</td><td>Performance of a contract (GDPR Art. 6(1)(b))</td></tr>
+        <tr><td>Improving the game (usage statistics)</td><td>Screen and button use, match summaries, account and installation ID, device information, approximate location</td><td>Legitimate interest (GDPR Art. 6(1)(f)); can be switched off in <em>Settings</em></td></tr>
         <tr><td>Preventing abuse</td><td>App verification result</td><td>Legitimate interest (GDPR Art. 6(1)(f))</td></tr>
         <tr><td>Showing and measuring ads</td><td>Device information, approximate location, ad interaction; the advertising identifier if you allow it</td><td>Consent for personalised ads and tracking (GDPR Art. 6(1)(a)); legitimate interest otherwise</td></tr>
       </tbody>
@@ -140,7 +157,8 @@
     <div class="table-scroll"><table>
       <thead><tr><th>Provider</th><th>Purpose</th></tr></thead>
       <tbody>
-        <tr><td>Google — Firebase Authentication, Cloud Firestore, App Check</td><td>Account, game profile, team names, app verification</td></tr>
+        <tr><td>Google — Firebase Authentication, Cloud Firestore, App Check</td><td>Account, game profile, team names, support requests, app verification</td></tr>
+        <tr><td>Google — Google Analytics for Firebase</td><td>Usage statistics</td></tr>
         <tr><td>Google — AdMob and User Messaging Platform</td><td>Ads and ad consent</td></tr>
         <tr><td>Apple — Game Center, App Attest, DeviceCheck</td><td>Identity, matchmaking, online matches, device verification</td></tr>
       </tbody>
@@ -148,7 +166,7 @@
     <p>These providers may process data outside Turkey and the EEA, in particular in the United States, under their standard contractual clauses and similar safeguards (GDPR Chapter V, KVKK Art. 9).</p>
 
     <h2>6. Retention</h2>
-    <p>Your game profile and team name are kept for as long as your account exists. Ad data is kept by Google for the periods Google sets for AdMob.</p>
+    <p>Your game profile, team name and support requests are kept for as long as your account exists. Usage statistics are kept for at most 14 months. Ad data is kept by Google for the periods Google sets for AdMob.</p>
 
     <h2>7. Your rights</h2>
     <p>Under the GDPR and KVKK you may access your data, have it corrected or deleted, restrict or object to its processing, and receive it in a portable form. Write to <a href="mailto:walletmonapp@yandex.com">walletmonapp@yandex.com</a> for any request, including deleting your account and game data; we reply within 30 days. This mailbox is hosted by Yandex in the Russian Federation, and your email is stored there. This is an occasional transfer made only to answer your request (GDPR Art. 49(1)(b)). You may also complain to your local data protection authority.</p>
