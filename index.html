@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kinetra Labs</title>
+  <meta name="description" content="Kinetra Labs — iOS oyunları ve uygulamaları. iOS games and apps.">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="/assets/goalpong-icon.png">
+  <style>
+    [data-lang] { display: none; }
+    html[lang="tr"] [data-lang="tr"], html[lang="en"] [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+<main class="wrap">
+  <header class="bar">
+    <a class="brand" href="/">Kinetra <span>Labs</span></a>
+    <nav class="lang"><a href="?lang=tr">Türkçe</a><a href="?lang=en">English</a></nav>
+  </header>
+
+  <section data-lang="tr">
+    <h1>Kinetra Labs</h1>
+    <p class="lead">iPhone için küçük, hızlı ve eğlenceli oyunlar ve uygulamalar.</p>
+  </section>
+  <section data-lang="en">
+    <h1>Kinetra Labs</h1>
+    <p class="lead">Small, quick and fun games and apps for iPhone.</p>
+  </section>
+
+  <div class="apps">
+    <article class="app">
+      <img src="/assets/goalpong-icon.png" alt="Goal Pong">
+      <div>
+        <h2>Goal Pong: Arcade Soccer</h2>
+        <p data-lang="tr">Kalecini sürükle, kaleni koru, rakip kaleye gol at.</p>
+        <p data-lang="en">Drag your keeper, guard your goal, score in theirs.</p>
+        <div class="links">
+          <a href="/goalpong/privacy/?lang=tr" data-lang="tr">Gizlilik Politikası</a>
+          <a href="/goalpong/privacy/?lang=en" data-lang="en">Privacy Policy</a>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <footer>
+    <p data-lang="tr">İletişim: <a href="mailto:walletmonapp@yandex.com">walletmonapp@yandex.com</a></p>
+    <p data-lang="en">Contact: <a href="mailto:walletmonapp@yandex.com">walletmonapp@yandex.com</a></p>
+  </footer>
+</main>
+<script>
+  // Shows the visitor's language: ?lang=en / ?lang=tr, else the browser's.
+  (function () {
+    var lang = new URLSearchParams(location.search).get('lang') || (navigator.language || '').slice(0, 2);
+    document.documentElement.lang = lang === 'tr' ? 'tr' : 'en';
+  })();
+</script>
+</body>
+</html>
