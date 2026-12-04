@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["MVKF4V6NB9.com.goalpong"],
+        "components": [
+          {
+            "/": "/goalpong/join*",
+            "comment": "Goal Pong: a shared room code (?code=K7P2Q9) opens the game at the room."
+          }
+        ]
+      }
+    ]
+  }
+}
